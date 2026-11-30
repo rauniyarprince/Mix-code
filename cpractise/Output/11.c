@@ -1,0 +1,39 @@
+#include <stdio.h>
+
+int search(int a[], int n, int key)
+{
+    int i;
+
+    for(i = 0; i < n; i++)
+    {
+        if(a[i] == key)
+            return i;
+    }
+
+    return -1;
+}
+
+int main()
+{
+    int a[100], n, i, key, result;
+
+    printf("Enter array size: ");
+    scanf("%d", &n);
+
+    printf("Enter array elements:\n");
+
+    for(i = 0; i < n; i++)
+        scanf("%d", &a[i]);
+
+    printf("Enter number to search: ");
+    scanf("%d", &key);
+
+    result = search(a, n, key);
+
+    if(result == -1)
+        printf("Number not found");
+    else
+        printf("Number found at index %d", result);
+
+    return 0;
+}
