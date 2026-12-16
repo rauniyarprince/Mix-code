@@ -4,7 +4,7 @@ int main(void) {
     FILE *file;
     char line[100];
 
-    /* Write to the file */
+    /* Write to the     file */
     file = fopen("student.txt", "w");
 
     if (file == NULL) {
